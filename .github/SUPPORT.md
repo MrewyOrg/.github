@@ -5,7 +5,7 @@
 For help with a MrewyOrg project, start with that repository's README, documentation, and support
 instructions.
 
-- For Botge setup and usage, see the [wiki](https://github.com/MrewyOrg/Botge/wiki) or ask in
+- For Botge setup and usage, see the [documentation](https://mrewyorg.github.io/Botge/) or ask in
   [Discussions](https://github.com/MrewyOrg/Botge/discussions).
 - Report bugs and request features in the affected repository's issue tracker. Search existing
   issues first and include the version, reproduction steps, and relevant logs without secrets.

@@ -1,4 +1,4 @@
 {
-  "*.md": ["prettier --write", "markdownlint-cli2", "cspell"],
-  "!(*.md|*.webp|*.png)": ["prettier --write --ignore-unknown", "cspell"]
+  "*.md": ["prettier --write", "markdownlint-cli2"],
+  "!(*.md|*.webp|*.png|*.jpeg)": ["prettier --write --ignore-unknown"]
 }

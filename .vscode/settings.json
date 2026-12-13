@@ -1,112 +1,105 @@
 {
-  // Terminal
-  "terminal.integrated.shellIntegration.enabled": true,
-
-  "terminal.integrated.suggest.insertTrailingSpace": false,
-  "terminal.integrated.suggest.showStatusBar": true,
-  "terminal.integrated.suggest.enabled": true,
-  "terminal.integrated.suggest.quickSuggestions": {
-    "commands": "on",
-    "arguments": "on",
-    "unknown": "off"
-  },
-
-  "terminal.integrated.tabs.showActions": "singleTerminalOrNarrow",
-  "terminal.integrated.tabs.title": "mrewyorg${separator}${process}",
-  "terminal.integrated.tabs.showActiveTerminal": "always",
-
-  "terminal.integrated.persistentSessionReviveProcess": "never",
-  "terminal.integrated.enablePersistentSessions": false,
-
-  "terminal.integrated.gpuAcceleration": "auto",
-  "terminal.integrated.enableImages": false,
-
-  "terminal.integrated.smoothScrolling": true,
-
-  "terminal.integrated.initialHint": false,
-
   // Editor
   "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.detectIndentation": false,
   "editor.formatOnPaste": true,
   "editor.formatOnSave": true,
   "editor.formatOnSaveMode": "file",
-
-  "editor.detectIndentation": false,
   "editor.insertSpaces": true,
+  "editor.smoothScrolling": true,
   "editor.tabSize": 2,
 
-  "editor.smoothScrolling": true,
-
   // Files
+  "files.associations": {
+    "**/.husky/commit-msg": "shellscript",
+    "**/.husky/pre-commit": "shellscript"
+  },
+  "files.autoSave": "onFocusChange",
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
   "files.readonlyInclude": {
     ".husky/_/**/*": true,
     "node_modules/**/*": true,
     "package-lock.json": true
   },
-  "files.trimTrailingWhitespace": true,
   "files.trimFinalNewlines": true,
-  "files.autoSave": "onFocusChange",
-  "files.insertFinalNewline": true,
-  "files.encoding": "utf8",
-  "files.eol": "\n",
-
-  "files.associations": {
-    "**/.husky/commit-msg": "shellscript",
-    "**/.husky/pre-commit": "shellscript"
-  },
-
-  "[markdown]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "files.trimTrailingWhitespace": false
-  },
-
+  "files.trimTrailingWhitespace": true,
   "files.watcherExclude": { "**/.husky/_/**": true },
 
   // Search
   "search.exclude": { "**/.husky/_/**": true },
   "search.useIgnoreFiles": true,
 
-  // Source Control
-  "scm.repositories.selectionMode": "single",
-  "scm.repositories.explorer": true,
-
-  "scm.showInputActionButton": false,
-
-  "scm.graph.badges": "all",
+  // Diff editor
+  "diffEditor.ignoreTrimWhitespace": false,
 
   // Workbench
-  "workbench.list.smoothScrolling": true,
   "workbench.iconTheme": "vscode-icons",
+  "workbench.list.smoothScrolling": true,
   "workbench.startupEditor": "none",
 
+  // Source control
+  "scm.graph.badges": "all",
+  "scm.repositories.explorer": true,
+  "scm.repositories.selectionMode": "single",
+  "scm.showInputActionButton": false,
+
   // Git
-  "git.enableCommitSigning": true,
   "git.alwaysSignOff": false,
   "git.autofetch": true,
+  "git.enableCommitSigning": true,
 
-  // GitHub
-  "githubPullRequests.defaultDeletionMethod.selectLocalBranch": false,
-  "githubPullRequests.defaultDeletionMethod.selectRemote": false,
+  // Terminal
+  "terminal.integrated.enableImages": false,
+  "terminal.integrated.enablePersistentSessions": false,
+  "terminal.integrated.gpuAcceleration": "auto",
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.persistentSessionReviveProcess": "never",
+  "terminal.integrated.shellIntegration.enabled": true,
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.suggest.enabled": true,
+  "terminal.integrated.suggest.insertTrailingSpace": false,
+  "terminal.integrated.suggest.quickSuggestions": {
+    "arguments": "on",
+    "commands": "on",
+    "unknown": "off"
+  },
+  "terminal.integrated.suggest.showStatusBar": true,
+  "terminal.integrated.tabs.showActions": "singleTerminalOrNarrow",
+  "terminal.integrated.tabs.showActiveTerminal": "always",
+  "terminal.integrated.tabs.title": "mrewyorg${separator}${process}",
+
+  // npm
+  "npm.packageManager": "npm",
+  "npm.scriptRunner": "npm",
 
   // Prettier
-  "prettier.requireConfig": true,
   "prettier.configPath": ".prettierrc.json",
   "prettier.ignorePath": ".prettierignore",
+  "prettier.requireConfig": true,
 
   // Markdownlint
   "markdownlint.configFile": ".markdownlint-cli2.jsonc",
   "markdownlint.run": "onSave",
 
-  // Spell checking
-  "cSpell.mergeCSpellSettings": false,
-
   // Commitlint
   "commitlint.config.file": ".commitlintrc.json",
   "commitlint.preferBundledLibraries": false,
 
-  // npm
-  "npm.packageManager": "npm",
-  "npm.scriptRunner": "npm",
+  // JSON schemas
+  "json.schemaDownload.trustedDomains": {
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://json-schema.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://schemastore.azurewebsites.net/": true,
+    "https://www.schemastore.org/": true
+  },
+
+  // GitHub
+  "githubPullRequests.defaultDeletionMethod.selectLocalBranch": false,
+  "githubPullRequests.defaultDeletionMethod.selectRemote": false,
 
   // GitLens
   "gitlens.ai.enabled": false,
@@ -114,18 +107,26 @@
   "gitlens.telemetry.enabled": false,
   "gitlens.virtualRepositories.enabled": false,
 
-  // vscode-icons
-  "vsicons.customIconFolderPath": "assets",
+  // File icons
   "vsicons.associations.files": [
-    { "icon": "mrewyorg-icon", "extensions": ["README.md"], "filename": true, "format": "png" }
+    {
+      "extensions": ["README.md"],
+      "filename": true,
+      "format": "png",
+      "icon": "mrewyorg-icon-christmas"
+    }
   ],
+  "vsicons.customIconFolderPath": "assets",
 
-  // Telemetry
+  // Privacy and chat
+  "chat.disableAIFeatures": false,
   "telemetry.editStats.enabled": false,
   "telemetry.feedback.enabled": false,
+  "telemetry.telemetryLevel": "off",
 
-  // Other
-  "diffEditor.ignoreTrimWhitespace": false,
-
-  "chat.disableAIFeatures": false
+  // Language overrides
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.trimTrailingWhitespace": false
+  }
 }

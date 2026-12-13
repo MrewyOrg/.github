@@ -1,19 +1,18 @@
 {
   "recommendations": [
-    // Project
+    // Formatting and validation
+    "DavidAnson.vscode-markdownlint",
     "EditorConfig.EditorConfig",
     "esbenp.prettier-vscode",
-
-    // Syntax
-    "streetsidesoftware.code-spell-checker",
-    "DavidAnson.vscode-markdownlint",
-    "github.vscode-github-actions",
     "joshbolduc.commitlint",
 
-    // Extras
+    // Git and GitHub
+    "eamodio.gitlens",
+    "github.vscode-github-actions",
     "GitHub.vscode-pull-request-github",
-    "vscode-icons-team.vscode-icons",
-    "eamodio.gitlens"
+
+    // Appearance
+    "vscode-icons-team.vscode-icons"
   ],
   "unwantedRecommendations": ["christian-kohler.npm-intellisense"]
 }

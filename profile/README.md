@@ -7,10 +7,10 @@
 
 ## Botge
 
-[Botge](https://github.com/MrewyOrg/Botge) brings Twitch-style emotes to Discord. Send and stack
-emotes from 7TV, BTTV, FFZ, and Twitch, or browse them in a Discord Activity.
+[Botge](https://github.com/MrewyOrg/Botge) brings 7TV emotes to Discord: chat composes, a Discord
+Activity for browsing and playing Guess, and native apps for managing server catalogs.
 
-[Documentation](https://github.com/MrewyOrg/Botge/wiki) ·
+[Documentation](https://mrewyorg.github.io/Botge/) ·
 [Releases](https://github.com/MrewyOrg/Botge/releases) ·
 [Discussions](https://github.com/MrewyOrg/Botge/discussions)
 
